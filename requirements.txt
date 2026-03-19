@@ -1,0 +1,8 @@
+streamlit>=1.32
+yfinance>=0.2.36
+pandas>=2.0
+plotly>=5.18
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+finvizfinance>=0.14
